@@ -1,5 +1,4 @@
 <img src="./banner.svg" alt="Yasmin Abdon · Engenharia de Software · UnB" width="100%">
-<img src="./banner.svg" alt="Yasmin Abdon · Engenharia de Software · UnB" width="100%">
 
 Estudante de Engenharia de Software na **Universidade de Brasília**, com foco em **arquitetura de sistemas**, **banco de dados** e **projetos orientados a dados**. Também treino para competições de programação em C/C++ e me interesso por qualidade e testes de software.
 
