@@ -31,7 +31,6 @@ Contribuições no [**Storybook**](https://github.com/storybookjs/storybook), a 
 - [**ProdLab Diag-Restaurantes**](https://github.com/yaabdon/prodlab-pige) — projeto de extensão (ProdLab/UnB): diagnóstico de maturidade operacional de restaurantes do DF, com banco de dados anonimizado para benchmarking setorial e relatórios com IA validados por pesquisadores
 - [**Radar-Acessibilidade-Gov**](https://github.com/yaabdon/Radar-Acessibilidade-Gov) — pipeline de dados que audita a acessibilidade (e-MAG) dos serviços do Gov.br e cruza com a satisfação do cidadão · Python, PostgreSQL (3FN), Supabase, Docker, Power BI
 - [**InfinityGirls**](https://github.com/yaabdon/InfinityGirls) — NASA Space Apps Challenge 2026: app de saúde para astronautas com API em FastAPI sobre Supabase e Row Level Security
-- [**2026-2-Followw**](https://github.com/yaabdon/2026-2-Followw) — uma nova forma de usar o SIGAA da UnB (projeto em equipe)
 - [**mds_othala_project**](https://github.com/yaabdon/mds_othala_project) — app mobile em equipe · React Native (Expo), Express, TypeORM e PostgreSQL
 
 ### ☾ Contato
