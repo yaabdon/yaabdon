@@ -35,4 +35,4 @@ Contribuições no [**Storybook**](https://github.com/storybookjs/storybook), a 
 
 ### ☾ Contato
 
-[LinkedIn](https://www.linkedin.com/in/seu-perfil)
+[LinkedIn](https://www.linkedin.com/in/yaabdon)
